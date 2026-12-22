@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=httpaus&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=ayushkrsharma27&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
 ---
@@ -44,7 +44,7 @@
   - MySQL database  
   - Responsive design  
 
-👉 https://github.com/httptocsi/seva-mitr  
+👉 https://github.com/ayushkrsharma27/seva-mitr  
 
 ---
 
@@ -63,7 +63,7 @@
 ## 🔥 Streak Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=httptocsi&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=ayushkrsharma27&theme=tokyonight" />
 </p>
 
 ---
@@ -71,7 +71,7 @@
 ## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github.com/httptocsi/ayushkrsharma27/blob/output/github-contribution-grid-snake.svg" />
+  <img src="https://github.com/ayushkrsharma27/ayushkrsharma27/blob/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
